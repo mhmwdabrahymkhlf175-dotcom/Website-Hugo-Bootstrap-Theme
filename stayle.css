@@ -1,0 +1,5 @@
+#section1 {
+    background-image :linear-gradient(to right,rgb(136, 16, 187),rgb(18, 5, 202));
+    height: 30rem;
+    background-size: cover;
+}
